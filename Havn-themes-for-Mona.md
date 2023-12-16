@@ -3,13 +3,14 @@ There seems to be small differences in the themes for the different platforms, s
 Here's links to _**Havn Daggry**_, the light mode version:
 
 ## Mac: 
+
 [Havn Daggry - Mona](mona-cat://0630)
 
-##iPad: 
+## iPad: 
 mona-cat://799d
 
 
-##iPhone: 
+## iPhone: 
 mona-cat://741a
 
 
