@@ -16,8 +16,9 @@ Same for the iPhone, but I included a QR code that might work as well: mona-cat:
 
 <img src="https://github.com/Erlendms/Havn-themes/blob/8a35adcb6e646c48cd7ae0e8088e73809a809a84/Mona/QR%20codes/havn-daggry-mona-iphone.png" width="100" />
 
+---
 
-**And here's a link to Havn Skumring, the dark mode version:**
+**And here's links to _**Havn Skumring**_, the dark mode version:**
 
 ## Mac: 
 mona-cat://a414
