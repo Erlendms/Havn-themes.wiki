@@ -12,13 +12,23 @@ Same for the iPad, but I included a QR code that might work as well: mona-cat://
 
 
 ## iPhone: 
-mona-cat://741a
+Same for the iPhone, but I included a QR code that might work as well: mona-cat://741a
+
+<img src="https://github.com/Erlendms/Havn-themes/blob/8a35adcb6e646c48cd7ae0e8088e73809a809a84/Mona/QR%20codes/havn-daggry-mona-iphone.png" width="100" />
 
 
-And here's a link to Havn Skumring, the dark mode version:
+**And here's a link to Havn Skumring, the dark mode version:**
 
-Mac: mona-cat://a414
+## Mac: 
+mona-cat://a414
 
-iPad: mona-cat://4828
+## iPad: 
 
-iPhone: mona-cat://f317
+Same for the iPad, but I included a QR code that might work as well: mona-cat://4828
+
+<img src="https://github.com/Erlendms/Havn-themes/blob/8a35adcb6e646c48cd7ae0e8088e73809a809a84/Mona/QR%20codes/havn-skumring-mona-ipad.png" width="100" />
+
+## iPhone: 
+Same for the iPhone, but I included a QR code that might work as well: mona-cat://f317
+
+<img src="https://github.com/Erlendms/Havn-themes/blob/8a35adcb6e646c48cd7ae0e8088e73809a809a84/Mona/QR%20codes/havn-skumring-mona-iphone.png" width="100" />
