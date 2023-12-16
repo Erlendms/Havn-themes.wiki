@@ -9,7 +9,7 @@ For the Mac, I think you have to copy the link into your browser: mona-cat://063
 Same for the iPad, but I included a QR code that might work as well: mona-cat://799d
 
 <div align="center">
-<img src="[https://github.com/Erlendms/Havn-themes/blob/8a35adcb6e646c48cd7ae0e8088e73809a809a84/Mona/QR%20codes/havn-daggry-mona-ipad.png" width="100" />
+<img src="https://github.com/Erlendms/Havn-themes/blob/8a35adcb6e646c48cd7ae0e8088e73809a809a84/Mona/QR%20codes/havn-daggry-mona-ipad.png" width="100" />
 </div>
 
 
